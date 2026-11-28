@@ -1,0 +1,16 @@
+{
+  "Games": [
+    {
+      "Id": "blade-ball",
+      "Name": "Blade Ball",
+      "PlaceId": 13772394625,
+      "Script": "https://api.jnkie.com/api/v1/luascripts/public/d51b3c78c20074596be281a841ac1a225bff94668b0ab65d26f0898c4b5bbfc1/download"
+    },
+    {
+      "Id": "malam-sama-opah",
+      "Name": "Malam Sama Opah",
+      "PlaceId": 91246277860636,
+      "Script": "https://api.jnkie.com/api/v1/luascripts/public/e74b8d48af6f3a507d0eee79d14ab5b6959bd8693633f90357062998be6f9c9b/download"
+    }
+  ]
+}
